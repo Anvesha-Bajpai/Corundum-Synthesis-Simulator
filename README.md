@@ -24,3 +24,5 @@ Requires Java (JDK 8 or newer):
 ```bash
 javac Simulator.java
 java Simulator
+
+https://github.com/user-attachments/assets/c5867456-24e7-40b7-99b0-0659bdba6302
