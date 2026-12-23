@@ -18,6 +18,8 @@ This is a simplified educational simulation rather than an exact laboratory mode
 - **Crystal Growth:** Uses an Arrhenius-style temperature dependence above `800 K` alongside a first-order depletion factor `(1.0 - currentYield)`.
 - **Simplifications:** Ignores spatial temperature gradients, exact phase diagrams, and detailed microwave-matter field distributions.
 
+https://github.com/user-attachments/assets/c5867456-24e7-40b7-99b0-0659bdba6302
+
 ## How to Run
 Requires Java (JDK 8 or newer):
 
@@ -25,4 +27,4 @@ Requires Java (JDK 8 or newer):
 javac Simulator.java
 java Simulator
 
-https://github.com/user-attachments/assets/c5867456-24e7-40b7-99b0-0659bdba6302
+
